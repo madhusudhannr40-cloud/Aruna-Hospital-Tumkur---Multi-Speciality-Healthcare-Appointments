@@ -1,0 +1,6 @@
+{
+  "name": "Aruna Hospital Tumkur - Multi-Speciality Healthcare & Appointments",
+  "description": "Aruna Hospital in Tumakuru, Karnataka. Explore healthcare departments, doctors, services and request an appointment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

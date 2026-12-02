@@ -1,0 +1,215 @@
+{
+  "config": {
+    "hospitalName": "Aruna Hospital",
+    "hospitalTagline": "Trusted Healthcare. Compassionate Care.",
+    "hospitalSubtitle": "Comprehensive healthcare services for you and your family in Tumakuru.",
+    "businessType": "Private / General / Multi-speciality Hospital",
+    "address": "Dr. Radhakrishnan Road, S.S. Puram, Tumakuru, Karnataka – 572102, India",
+    "street": "Dr. Radhakrishnan Road",
+    "area": "S.S. Puram",
+    "city": "Tumakuru",
+    "state": "Karnataka",
+    "pincode": "572102",
+    "country": "India",
+    "phone": "+91 816 227 6408",
+    "emergencyPhone": "+91 816 227 6408",
+    "googleMapsUrl": "https://maps.app.goo.gl/YY2de5HDUTKKvTnHA",
+    "googleMapsEmbedQuery": "Aruna+Hospital+Dr+Radhakrishnan+Road+SS+Puram+Tumakuru",
+    "availability": "24/7 Hospital Availability",
+    "opdTimings": "Mon - Sat: 9:00 AM - 1:30 PM & 4:30 PM - 8:00 PM | Sun: 9:30 AM - 1:00 PM",
+    "announcement": "Welcome to Aruna Hospital. For OPD consultation, please book your appointment online or call our hospital desk directly at +91 816 227 6408.",
+    "showAnnouncement": true,
+    "socialLinks": {
+      "facebook": "https://facebook.com",
+      "instagram": "https://instagram.com"
+    },
+    "supabaseConfig": {
+      "projectId": "gfyrdhhtbwfkxxkotvsh",
+      "projectUrl": "https://gfyrdhhtbwfkxxkotvsh.supabase.co",
+      "region": "ap-southeast-1",
+      "apiKey": "sb_publishable_R1W0PEPO3Appc5adL9hpTA_v96bwbZU",
+      "enabled": true,
+      "tableName": "appointments"
+    }
+  },
+  "departments": [
+    {
+      "id": "dept-gen-med",
+      "name": "General Health / General Medicine",
+      "code": "GENMED",
+      "iconName": "Stethoscope",
+      "shortDescription": "Comprehensive primary healthcare evaluations, diagnosis of systemic illnesses, and routine medical checkups.",
+      "detailedDescription": "Our General Medicine department provides preventive health assessments, outpatient management for acute and chronic conditions, fever investigations, and routine adult medical evaluations.",
+      "commonConditions": [
+        "Routine Health Checkup",
+        "Seasonal Fevers & Infections",
+        "Hypertension & Diabetes Follow-up",
+        "Digestive & Respiratory Discomfort"
+      ],
+      "opdSchedule": "Daily: Morning & Evening OPD",
+      "consultationRoom": "OPD Consultation Wing - Room 1 & 2",
+      "contactForDetails": false
+    },
+    {
+      "id": "dept-gen-surg",
+      "name": "General Surgery",
+      "code": "GENSURG",
+      "iconName": "Scissors",
+      "shortDescription": "Surgical evaluations, minor operative care, wound management, and post-operative follow-up consultations.",
+      "detailedDescription": "The General Surgery service at Aruna Hospital handles outpatient surgical consultations, dressing and wound assessments, elective surgical reviews, and post-intervention evaluations.",
+      "commonConditions": [
+        "Surgical Evaluation & Consultation",
+        "Minor Wound Care & Dressings",
+        "Post-operative Review",
+        "Abdominal & Soft Tissue Consultation"
+      ],
+      "opdSchedule": "Mon - Sat OPD Hours",
+      "consultationRoom": "Surgical Consultation - Room 4",
+      "contactForDetails": false
+    },
+    {
+      "id": "dept-ortho",
+      "name": "Orthopaedics",
+      "code": "ORTHO",
+      "iconName": "Activity",
+      "shortDescription": "Care for bone, joint, fracture, and musculoskeletal conditions with patient-focused clinical attention.",
+      "detailedDescription": "Focused outpatient orthopaedic care addressing traumatic injuries, fractures, chronic joint stiffness, back pain, and musculoskeletal discomfort.",
+      "commonConditions": [
+        "Fracture & Sprain Evaluation",
+        "Chronic Knee & Back Pain",
+        "Bone & Joint Assessments",
+        "Sports & Physical Discomfort"
+      ],
+      "opdSchedule": "Mon - Sat OPD Hours",
+      "consultationRoom": "Orthopaedic OPD - Room 3",
+      "contactForDetails": false
+    },
+    {
+      "id": "dept-paed",
+      "name": "Paediatrics",
+      "code": "PAED",
+      "iconName": "Baby",
+      "shortDescription": "Child healthcare consultations, growth and wellness assessments, and general paediatric evaluations.",
+      "detailedDescription": "Dedicated child health clinic focusing on routine wellness, nutritional guidance, child fever management, and developmental consultations in a calm, family-friendly environment.",
+      "commonConditions": [
+        "Child Health & Wellness Check",
+        "Paediatric Fever & Common Ailments",
+        "Nutritional & Growth Review",
+        "Immunization Advisory"
+      ],
+      "opdSchedule": "Daily OPD Hours",
+      "consultationRoom": "Paediatric Wing - Room 5",
+      "contactForDetails": false
+    },
+    {
+      "id": "dept-gyn-obs",
+      "name": "Gynaecology & Obstetrics",
+      "code": "GYNOBS",
+      "iconName": "HeartPulse",
+      "shortDescription": "Women's healthcare, antenatal checkups, post-natal guidance, and comprehensive clinical consultations.",
+      "detailedDescription": "Caring healthcare for women at every stage of life. Providing routine gynaecological evaluations, antenatal wellness visits, maternal care discussions, and health counseling.",
+      "commonConditions": [
+        "Antenatal & Maternity Consultations",
+        "Routine Gynaecological Assessments",
+        "Women's Preventive Health Checkup",
+        "Postnatal Wellness Advisory"
+      ],
+      "opdSchedule": "Mon - Sat OPD Hours",
+      "consultationRoom": "Maternal Health Wing - Room 6",
+      "contactForDetails": false
+    },
+    {
+      "id": "dept-joint-rep",
+      "name": "Joint Replacement / Orthopaedic Care",
+      "code": "JOINTO",
+      "iconName": "Bone",
+      "shortDescription": "Specialized joint evaluation, mobility rehabilitation counseling, and severe arthritis management.",
+      "detailedDescription": "Dedicated focus on advanced degenerative joint conditions, hip and knee mobility assessments, pre-procedure counseling, and mobility rehabilitation programs.",
+      "commonConditions": [
+        "Advanced Knee & Hip Arthritis",
+        "Mobility & Joint Assessment",
+        "Rehabilitation Guidance",
+        "Second Opinion Consultations"
+      ],
+      "opdSchedule": "Scheduled OPD Days",
+      "consultationRoom": "Speciality Consultation Chamber",
+      "contactForDetails": false
+    }
+  ],
+  "doctors": [],
+  "timeSlots": [
+    "09:30 AM",
+    "10:00 AM",
+    "10:30 AM",
+    "11:00 AM",
+    "11:30 AM",
+    "12:00 PM",
+    "12:30 PM",
+    "04:30 PM",
+    "05:00 PM",
+    "05:30 PM",
+    "06:00 PM",
+    "06:30 PM",
+    "07:00 PM",
+    "07:30 PM"
+  ],
+  "appointments": [
+    {
+      "id": "ARH-2609-2747",
+      "patientName": "Madhusudhan N R",
+      "age": 20,
+      "gender": "Male",
+      "mobileNumber": "9743286872",
+      "email": "",
+      "departmentId": "dept-gen-med",
+      "departmentName": "General Health / General Medicine",
+      "doctorId": "",
+      "doctorName": "Department OPD Consultant",
+      "appointmentDate": "2026-09-27",
+      "appointmentTime": "10:00 AM",
+      "reasonForVisit": "General health consultation",
+      "patientType": "New Patient",
+      "status": "Pending",
+      "createdAt": "2026-09-25T15:56:26.313Z",
+      "adminNotes": ""
+    },
+    {
+      "id": "ARH-2609-1001",
+      "patientName": "Ramesh Gowda",
+      "age": 48,
+      "gender": "Male",
+      "mobileNumber": "+91 98450 12345",
+      "email": "ramesh.g@example.com",
+      "departmentId": "dept-ortho",
+      "departmentName": "Orthopaedics",
+      "doctorId": "",
+      "doctorName": "Department OPD Consultant",
+      "appointmentDate": "2026-09-26",
+      "appointmentTime": "10:30 AM",
+      "reasonForVisit": "Follow-up evaluation for knee joint stiffness.",
+      "patientType": "Existing Patient",
+      "status": "Confirmed",
+      "createdAt": "2026-09-25T08:30:00.000Z",
+      "adminNotes": "Confirmed by front desk. Patient requested morning slot."
+    },
+    {
+      "id": "ARH-2609-1002",
+      "patientName": "Sowmya K. N.",
+      "age": 32,
+      "gender": "Female",
+      "mobileNumber": "+91 94480 87654",
+      "email": "sowmya.kn@example.com",
+      "departmentId": "dept-paed",
+      "departmentName": "Paediatrics",
+      "doctorId": "",
+      "doctorName": "Department OPD Consultant",
+      "appointmentDate": "2026-09-26",
+      "appointmentTime": "11:30 AM",
+      "reasonForVisit": "General health checkup for 4-year-old child.",
+      "patientType": "New Patient",
+      "status": "Pending",
+      "createdAt": "2026-09-25T08:35:00.000Z",
+      "adminNotes": ""
+    }
+  ]
+}
